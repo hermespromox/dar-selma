@@ -4,15 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dar Selma — Maison d'hôtes & Coliving Bien-être | Tunisie</title>
-<meta name="description" content="Dar Selma, une maison d'hôtes méditerranéenne en Tunisie dédiée aux retraites sportives et bien-être. Yoga, kitesurf, coworking, hammam. 5 suites, 2 200 m² de jardin.">
-<meta name="keywords" content="maison d'hôtes Tunisie, coliving bien-être, retraite yoga Tunisie, retraite sportive Tunisie, kitesurf Tunisie, hammam, sauna, coworking Tunisie, architecture méditerranéenne">
+<meta name="description" content="Dar Selma, une maison d'hôtes méditerranéenne où l'architecture crée la communauté. Piscine, coworking et salon forment un seul espace visuel. Yoga, kitesurf, potager vivant, hammam. 5 suites sur 2 200 m².">
+<meta name="keywords" content="maison d'hôtes Tunisie, coliving bien-être, retraite yoga Tunisie, architecture communautaire, coworking Tunisie, potager vivant, kitesurf Tunisie, hammam, sauna, architecture méditerranéenne">
 <meta name="robots" content="index, follow">
 <meta name="googlebot" content="index, follow">
 <meta name="geo.region" content="TN">
-<meta name="geo.placename" content="Tunisie">
 <link rel="canonical" href="https://dar-selma.vercel.app/">
-<meta property="og:title" content="Dar Selma — Maison d'hôtes & Coliving Bien-être | Tunisie">
-<meta property="og:description" content="Une maison méditerranéenne dédiée aux retraites sportives et bien-être. Yoga, pilates, kitesurf, hammam, coworking. 5 suites sur 2 200 m².">
+<meta property="og:title" content="Dar Selma — L'architecture qui crée la communauté | Tunisie">
+<meta property="og:description" content="Coworking, conversation pit et terrasse piscine forment un seul espace visuel. Yoga, kitesurf, potager vivant, hammam. 5 suites sur 2 200 m².">
 <meta property="og:image" content="https://dar-selma.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -32,6 +31,8 @@
   --accent: #b8753e;
   --accent-light: #f5ede4;
   --green: #4a6741;
+  --green-light: #eaf0e6;
+  --water: #7ba4a8;
   --radius: 24px;
   --shell: 1120px;
 }
@@ -40,7 +41,6 @@ html{scroll-behavior:smooth}
 body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
 .shell{max-width:var(--shell);margin:0 auto;padding-left:28px;padding-right:28px}
 
-/* header */
 header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 header .shell{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
@@ -53,11 +53,10 @@ nav a:hover{color:var(--ink)}
 .nav-cta{background:var(--accent);color:#fff;padding:10px 22px;border-radius:999px;font-size:13.5px;font-weight:600;text-decoration:none;transition:all .2s}
 .nav-cta:hover{box-shadow:0 8px 24px rgba(184,117,62,.28);color:#fff}
 
-/* hero */
 .hero{padding:100px 0 80px;text-align:center}
 .hero .shell{max-width:780px}
 .hero .eyebrow{display:inline-block;background:var(--accent-light);color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:28px}
-.hero h1{font-size:clamp(40px,6vw,68px);font-weight:800;letter-spacing:-.05em;line-height:1.02;margin-bottom:24px;color:var(--ink)}
+.hero h1{font-size:clamp(36px,5.5vw,60px);font-weight:800;letter-spacing:-.05em;line-height:1.04;margin-bottom:24px;color:var(--ink)}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .hero .lead{font-size:clamp(16px,2vw,18px);color:var(--muted);max-width:580px;margin:0 auto 36px;line-height:1.65}
 .hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
@@ -68,23 +67,76 @@ nav a:hover{color:var(--ink)}
 .btn-outline:hover{border-color:var(--accent);color:var(--accent)}
 .btn-dark{background:var(--ink);color:#fff}
 
-/* concept */
-.concept{padding:80px 0;background:var(--soft)}
-.concept .shell{max-width:760px;text-align:center}
-.concept h2{font-size:clamp(28px,3.5vw,42px);font-weight:800;letter-spacing:-.04em;margin-bottom:20px}
-.concept p{font-size:16px;color:var(--muted);line-height:1.75;margin-bottom:16px}
+.stats-bar{padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:flex;justify-content:center;gap:64px;flex-wrap:wrap}
+.stat-item{text-align:center}
+.stat-num{font-size:32px;font-weight:800;color:var(--accent);letter-spacing:-.03em}
+.stat-lbl{font-size:13px;color:var(--muted);margin-top:4px}
+
+.section{padding:100px 0}
+.section-soft{background:var(--soft)}
+.section-head{text-align:center;margin-bottom:56px}
+.section-head h2{font-size:clamp(30px,4vw,48px);font-weight:800;letter-spacing:-.04em;margin-bottom:14px;line-height:1.1}
+.section-head p{color:var(--muted);font-size:16px;max-width:600px;margin:0 auto}
+
+/* arrivée */
+.arrival-visual{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.arrival-text{padding:56px 48px;display:flex;flex-direction:column;justify-content:center}
+.arrival-text h2{font-size:clamp(26px,3vw,38px);font-weight:800;letter-spacing:-.03em;margin-bottom:16px}
+.arrival-text p{color:var(--muted);font-size:15px;line-height:1.7;margin-bottom:12px}
+.arrival-illustration{background:linear-gradient(135deg,#e8e0d5 0%,#d4c9b8 30%,#c4b8a2 60%,#b8a88e 100%);display:flex;align-items:center;justify-content:center;min-height:400px;position:relative;overflow:hidden}
+.arrival-diagram{position:relative;width:280px;height:280px}
+.arrival-diagram .pool{position:absolute;top:60px;left:40px;width:200px;height:120px;background:rgba(123,164,168,.35);border-radius:20px;border:2px solid rgba(123,164,168,.5)}
+.arrival-diagram .path{position:absolute;bottom:40px;left:50%;width:2px;height:100px;background:var(--accent);transform:translateX(-50%)}
+.arrival-diagram .path::after{content:"vous";position:absolute;bottom:-24px;left:-14px;font-size:11px;color:var(--accent);font-weight:700}
+.arrival-diagram .eye{position:absolute;top:20px;left:50%;transform:translateX(-50%);font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.arrival-diagram .arrow{position:absolute;top:140px;left:140px;font-size:20px;color:var(--accent)}
+
+/* insight callout */
+.insight{background:var(--ink);color:#fff;padding:80px 0;text-align:center}
+.insight .shell{max-width:760px}
+.insight h2{font-size:clamp(26px,3.5vw,40px);font-weight:700;letter-spacing:-.03em;margin-bottom:20px;line-height:1.2}
+.insight h2 em{font-style:normal;color:var(--accent)}
+.insight p{color:rgba(255,255,255,.65);font-size:15px;line-height:1.7;max-width:600px;margin:0 auto}
+
+/* spatial concept */
+.spatial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.spatial-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px 28px;transition:all .2s}
+.spatial-card:hover{border-color:var(--accent)}
+.spatial-card .num{font-size:48px;font-weight:800;color:var(--accent-light);line-height:1;margin-bottom:12px}
+.spatial-card h3{font-size:17px;font-weight:700;margin-bottom:8px}
+.spatial-card p{font-size:13.5px;color:var(--muted);line-height:1.6}
+
+/* hub — patio */
+.hub-diagram{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:56px 48px;text-align:center;margin-top:48px}
+.hub-diagram h3{font-size:22px;font-weight:700;margin-bottom:32px}
+.hub-nodes{display:flex;justify-content:center;align-items:center;gap:0;flex-wrap:wrap}
+.hub-center{width:100px;height:100px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;text-align:center;line-height:1.3;z-index:2;flex-shrink:0}
+.hub-spoke{display:flex;align-items:center;gap:0}
+.hub-line{width:40px;height:2px;background:var(--line)}
+.hub-node{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:16px 22px;font-size:14px;font-weight:600;white-space:nowrap}
+.hub-connector{font-size:24px;color:var(--muted);margin:0 8px}
+@media(max-width:920px){
+  .hub-nodes{flex-direction:column;gap:8px}
+  .hub-spoke{flex-direction:column;gap:4px}
+  .hub-line{width:2px;height:20px}
+  .hub-connector{display:none}
+}
+
+/* one visual space */
+.visual-space{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;margin-top:48px}
+.visual-text{padding:56px 48px;display:flex;flex-direction:column;justify-content:center}
+.visual-text h3{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.03em;margin-bottom:16px}
+.visual-text p{color:var(--muted);font-size:15px;line-height:1.7;margin-bottom:12px}
+.visual-illustration{background:linear-gradient(135deg,#dce8e9 0%,#c5d8d9 40%,#b8cdce 100%);display:flex;align-items:center;justify-content:center;min-height:380px;padding:40px}
+.visual-illustration .label{font-size:13px;color:var(--water);font-weight:600;text-align:center;line-height:1.6}
 
 /* suites */
-.suites{padding:100px 0}
-.suites .shell{max-width:var(--shell)}
-.section-head{text-align:center;margin-bottom:56px}
-.section-head h2{font-size:clamp(30px,4vw,48px);font-weight:800;letter-spacing:-.04em;margin-bottom:14px}
-.section-head p{color:var(--muted);font-size:16px;max-width:560px;margin:0 auto}
-.suite-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-bottom:48px}
+.suite-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-bottom:28px}
 .suite-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:40px 32px;transition:all .25s}
 .suite-card:hover{border-color:var(--accent);box-shadow:0 12px 32px rgba(0,0,0,.04)}
 .suite-card .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 14px;border-radius:999px;margin-bottom:18px}
-.tag-double{background:#e8f0e4;color:var(--green)}
+.tag-double{background:var(--green-light);color:var(--green)}
 .tag-quad{background:var(--accent-light);color:var(--accent)}
 .suite-card h3{font-size:22px;font-weight:700;margin-bottom:6px}
 .suite-card .sub{font-size:13px;color:var(--muted);margin-bottom:18px}
@@ -93,8 +145,6 @@ nav a:hover{color:var(--ink)}
 .suite-features li::before{content:"·";color:var(--accent);font-weight:700;font-size:18px}
 
 /* communs */
-.communs{padding:100px 0;background:var(--soft)}
-.communs .section-head{margin-bottom:56px}
 .common-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .common-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px 28px;transition:all .2s}
 .common-card:hover{border-color:var(--accent)}
@@ -102,9 +152,15 @@ nav a:hover{color:var(--ink)}
 .common-card h3{font-size:18px;font-weight:700;margin-bottom:8px}
 .common-card p{font-size:13.5px;color:var(--muted);line-height:1.55}
 
+/* potager */
+.potager-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px}
+.potager-card{text-align:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 16px;transition:all .2s}
+.potager-card:hover{border-color:var(--green);background:var(--green-light)}
+.potager-card .icon{font-size:36px;margin-bottom:12px}
+.potager-card h4{font-size:14px;font-weight:700;margin-bottom:4px}
+.potager-card span{font-size:12px;color:var(--muted)}
+
 /* architecture */
-.architecture{padding:100px 0}
-.architecture .shell{max-width:900px}
 .arch-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
 .arch-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:40px 32px;position:relative;overflow:hidden}
 .arch-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px}
@@ -117,8 +173,7 @@ nav a:hover{color:var(--ink)}
 .arch-card ul li{font-size:13.5px;color:var(--muted);padding:5px 0;padding-left:18px;position:relative}
 .arch-card ul li::before{content:"—";position:absolute;left:0;color:var(--accent)}
 
-/* experience */
-.experience{padding:100px 0;background:var(--soft)}
+/* expérience */
 .activity-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px}
 .activity-card{text-align:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 16px;transition:all .2s}
 .activity-card:hover{border-color:var(--accent)}
@@ -127,7 +182,7 @@ nav a:hover{color:var(--ink)}
 .activity-card span{font-size:12px;color:var(--muted)}
 
 /* contact */
-.contact{padding:100px 0;text-align:center}
+.contact{text-align:center}
 .contact .shell{max-width:680px}
 .contact h2{font-size:clamp(28px,4vw,46px);font-weight:800;letter-spacing:-.04em;margin-bottom:16px}
 .contact p{color:var(--muted);margin-bottom:12px;font-size:16px}
@@ -135,29 +190,23 @@ nav a:hover{color:var(--ink)}
 .contact .btn-primary{margin-bottom:12px}
 .contact .disclaimer{font-size:12px;color:var(--muted);margin-top:24px;line-height:1.5}
 
-/* footer */
 footer{border-top:1px solid var(--line);padding:48px 0 32px;background:var(--soft)}
 footer .shell{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
 footer .brand{font-size:14px;font-weight:600}
 footer .legal{font-size:12px;color:var(--muted)}
 
-/* stats bar */
-.stats-bar{padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stats-grid{display:flex;justify-content:center;gap:64px;flex-wrap:wrap}
-.stat-item{text-align:center}
-.stat-num{font-size:32px;font-weight:800;color:var(--accent);letter-spacing:-.03em}
-.stat-lbl{font-size:13px;color:var(--muted);margin-top:4px}
-
-.toast{position:fixed;bottom:32px;right:32px;background:var(--ink);color:#fff;padding:14px 24px;border-radius:12px;font-size:14px;font-weight:500;z-index:200;opacity:0;transform:translateY(10px);transition:all .3s;pointer-events:none}
-.toast.show{opacity:1;transform:translateY(0)}
-
 @media(max-width:920px){
   .shell{padding-left:20px;padding-right:20px}
+  .arrival-visual,.visual-space{grid-template-columns:1fr}
+  .arrival-illustration,.visual-illustration{min-height:240px}
   .suite-grid{grid-template-columns:1fr}
   .common-grid{grid-template-columns:1fr 1fr}
+  .spatial-grid{grid-template-columns:1fr}
   .arch-grid{grid-template-columns:1fr}
-  .activity-grid{grid-template-columns:1fr 1fr}
+  .activity-grid,.potager-grid{grid-template-columns:1fr 1fr}
   .stats-grid{gap:32px}
+  .arrival-text,.visual-text{padding:40px 32px}
+  .hub-diagram{padding:40px 24px}
 }
 @media(max-width:640px){
   header .shell{height:60px}
@@ -165,7 +214,7 @@ footer .legal{font-size:12px;color:var(--muted)}
   nav a:not(.nav-cta){display:none}
   .hero{padding:64px 0 48px}
   .common-grid{grid-template-columns:1fr}
-  .activity-grid{grid-template-columns:1fr 1fr}
+  .activity-grid,.potager-grid{grid-template-columns:1fr 1fr}
   .stats-grid{gap:20px}
   .stat-num{font-size:24px}
 }
@@ -183,22 +232,24 @@ footer .legal{font-size:12px;color:var(--muted)}
       </div>
     </a>
     <nav>
-      <a href="#concept">Vision</a>
+      <a href="#arrivee">L'arrivée</a>
       <a href="#suites">Hébergement</a>
       <a href="#communs">Espaces</a>
+      <a href="#potager">Potager</a>
       <a href="#contact" class="nav-cta">Manifester votre intérêt</a>
     </nav>
   </div>
 </header>
 
+<!-- HERO — community through architecture -->
 <section class="hero">
   <div class="shell">
     <div class="eyebrow">Tunisie — Ouverture projetée 2027</div>
-    <h1>Une maison<br>pour <em>se retrouver</em>.</h1>
-    <p class="lead">Dar Selma est une maison d'hôtes méditerranéenne pensée comme un refuge. Retraites sportives, yoga face à la mer, kitesurf, coworking au jardin. Dix à quatorze résidents, cinq suites, un lieu à taille humaine où l'on vient seul et l'on repart entouré.</p>
+    <h1>L'architecture<br><em>qui crée la communauté.</em></h1>
+    <p class="lead">Dar Selma n'est pas un hôtel. C'est un lieu où le coworking, le conversation pit et la terrasse piscine <strong>ne forment qu'un seul espace visuel</strong>. Les télétravailleurs voient les sportifs revenir du beach tennis. Les participants au yoga traversent le jardin devant ceux qui discutent au bord de l'eau. Ce sont ces croisements, <strong>ces hasards organisés par l'architecture</strong>, qui créent une communauté — et justifient une expérience premium.</p>
     <div class="hero-ctas">
-      <a href="#contact" class="btn btn-primary">Recevoir le dossier →</a>
-      <a href="#concept" class="btn btn-outline">Découvrir le projet</a>
+      <a href="#arrivee" class="btn btn-primary">Explorer le projet →</a>
+      <a href="#contact" class="btn btn-outline">Recevoir le dossier</a>
     </div>
   </div>
 </section>
@@ -212,19 +263,121 @@ footer .legal{font-size:12px;color:var(--muted)}
   </div>
 </div>
 
-<section class="concept" id="concept">
+<!-- L'ARRIVÉE -->
+<section class="section" id="arrivee">
   <div class="shell">
-    <h2>Ni un hôtel, ni une villa.</h2>
-    <p>Dar Selma est un <strong>lieu de vie à taille humaine</strong> conçu pour les retraites sportives et bien-être. L'architecture favorise les <strong>rencontres naturelles</strong> tout en préservant des espaces d'intimité. Le cœur du projet est un grand salon organisé autour d'un <strong>conversation pit</strong> — le point de ralliement de la maison.</p>
-    <p>L'implantation en U autour d'un patio central crée des <strong>vues croisées</strong> sur le jardin et la piscine. Chaque suite dispose d'une relation privilégiée avec l'extérieur. La cuisine des hôtes, indépendante mais ouverte, dialogue avec une salle à manger conviviale capable d'accueillir l'ensemble des résidents.</p>
+    <div class="arrival-visual">
+      <div class="arrival-text">
+        <h2>L'arrivée.<br>La piscine d'abord.</h2>
+        <p>Vous franchissez le seuil de Dar Selma. La première chose que vous voyez — avant même d'atteindre votre chambre — c'est <strong>la piscine</strong>. Ce plan d'eau calme, bordé de terrasses ombragées, traverse votre champ de vision et vous installe immédiatement dans l'ambiance du lieu.</p>
+        <p>Pas de couloir d'hôtel impersonnel. Pas de réception froide. Une traversée douce du patio, une vue qui s'ouvre, et la promesse silencieuse que <strong>vous êtes arrivé quelque part</strong>.</p>
+      </div>
+      <div class="arrival-illustration">
+        <div class="arrival-diagram">
+          <div class="eye">Votre regard</div>
+          <div class="pool"></div>
+          <div class="arrow">→</div>
+          <div class="path"></div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="suites" id="suites">
+<!-- INSIGHT -->
+<section class="insight">
+  <div class="shell">
+    <h2>Piscine + coworking + café + salon = <em>un seul grand espace</em> connecté visuellement.</h2>
+    <p>Ce n'est pas la qualité des chambres qui justifie un tarif premium. C'est ce que vous voyez depuis votre poste de travail : les sportifs qui rentrent du beach tennis, les conversations au bord de l'eau, les participants au yoga qui traversent le jardin. <strong>C'est ce spectacle quotidien qui crée la communauté.</strong></p>
+  </div>
+</section>
+
+<!-- PATIO — LE CARREFOUR -->
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <h2>Le patio,<br>carrefour naturel de la maison</h2>
+      <p>Depuis le patio central, vous accédez à tout. Et surtout, <strong>vous croisez tout le monde</strong>.</p>
+    </div>
+    <div class="hub-diagram">
+      <h3>Le patio — nœud de circulation</h3>
+      <div class="hub-nodes">
+        <div class="hub-node">💻 Coworking</div>
+        <div class="hub-connector">↔</div>
+        <div class="hub-center">PATIO</div>
+        <div class="hub-connector">↔</div>
+        <div class="hub-node">🛋️ Salon</div>
+      </div>
+      <div style="display:flex;justify-content:center;gap:16px;margin-top:16px;flex-wrap:wrap">
+        <div class="hub-node">🏊 Piscine</div>
+        <div class="hub-node">🧘 Yoga</div>
+      </div>
+      <p style="margin-top:24px;color:var(--muted);font-size:14px">Depuis le patio, 4 accès directs. Les résidents se croisent naturellement dix fois par jour sans que rien ne soit forcé. <strong>La communauté n'est pas une activité : c'est une conséquence du plan.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- UN SEUL ESPACE VISUEL -->
+<section class="section section-soft">
+  <div class="shell">
+    <div class="section-head">
+      <h2>Un seul espace visuel</h2>
+      <p>Coworking (40 m²), conversation pit (45 m²) et terrasse piscine forment <strong>un seul volume traversant</strong>. Aucune cloison pleine. Des menuiseries coulissantes du sol au plafond. La transparence totale.</p>
+    </div>
+    <div class="visual-space">
+      <div class="visual-text">
+        <h3>Ce que voit<br>le télétravailleur</h3>
+        <p>Depuis son poste de coworking, il voit :</p>
+        <p>→ Les sportifs qui rentrent du beach tennis, serviette sur l'épaule<br>
+        → Les résidents qui discutent au bord de la piscine, un thé à la main<br>
+        → Les participants au yoga qui traversent le jardin vers la salle<br>
+        → Le citronnier du patio qui bouge dans la brise</p>
+        <p><strong>Il ne travaille pas dans un bureau. Il travaille dans la vie de la maison.</strong></p>
+      </div>
+      <div class="visual-illustration">
+        <div class="label">
+          💻 Coworking ——— 🛋️ Conversation Pit ——— 🏊 Piscine<br><br>
+          ← 40 m² → ← 45 m² → ← Terrasse →<br><br>
+          <span style="font-size:11px">Un seul volume traversant. Cloisons = zéro.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 PRINCIPES -->
+<section class="section">
+  <div class="shell">
+    <div class="section-head">
+      <h2>Trois principes<br>d'organisation spatiale</h2>
+      <p>Chaque décision architecturale répond à une question simple : est-ce que ça fait se croiser les gens ?</p>
+    </div>
+    <div class="spatial-grid">
+      <div class="spatial-card">
+        <div class="num">01</div>
+        <h3>Fluidité des circulations</h3>
+        <p>Tous les déplacements convergent vers le patio. Aucun couloir fermé. Les trajets entre la chambre, le coworking, le salon et la piscine sont autant d'occasions de croiser les autres résidents.</p>
+      </div>
+      <div class="spatial-card">
+        <div class="num">02</div>
+        <h3>Vues croisées</h3>
+        <p>L'implantation en U garantit que chaque espace commun regarde vers les autres. Depuis le salon, vous voyez la piscine. Depuis le coworking, vous voyez le jardin et les terrains de sport. Rien n'est caché.</p>
+      </div>
+      <div class="spatial-card">
+        <div class="num">03</div>
+        <h3>Intimité préservée</h3>
+        <p>Les suites sont délibérément en retrait. Les espaces communs sont le théâtre de la vie collective ; les chambres sont des refuges silencieux. La communauté ne se fait jamais au détriment du repos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HÉBERGEMENT -->
+<section class="section section-soft" id="suites">
   <div class="shell">
     <div class="section-head">
       <h2>L'hébergement</h2>
-      <p>Cinq suites pensées pour le confort, l'intimité et la connexion au jardin.</p>
+      <p>Cinq suites pensées pour le confort et l'intimité. En retrait des espaces communs, tournées vers le jardin.</p>
     </div>
     <div class="suite-grid">
       <div class="suite-card">
@@ -293,48 +446,70 @@ footer .legal{font-size:12px;color:var(--muted)}
   </div>
 </section>
 
-<section class="communs" id="communs">
+<!-- ESPACES COMMUNS -->
+<section class="section" id="communs">
   <div class="shell">
     <div class="section-head">
-      <h2>Les espaces communs</h2>
-      <p>Le cœur du projet : des lieux pensés pour la rencontre, le partage et le ressourcement.</p>
+      <h2>Espaces communs</h2>
+      <p>Chaque espace est pensé pour sa fonction ET pour sa relation visuelle avec les autres.</p>
     </div>
     <div class="common-grid">
       <div class="common-card">
         <div class="icon">🛋️</div>
         <h3>Salon & Conversation Pit</h3>
-        <p>Le point de ralliement central de la maison. Un espace en contrebas autour d'une cheminée, conçu pour les discussions du soir, les apéritifs et les rencontres spontanées entre résidents.</p>
+        <p>45 m² en contrebas autour d'une cheminée. Ouvert visuellement sur la piscine d'un côté, sur le coworking de l'autre. Le point de ralliement du soir.</p>
       </div>
       <div class="common-card">
         <div class="icon">🍽️</div>
         <h3>Cuisine & Salle à manger</h3>
-        <p>Une cuisine indépendante mais ouverte, directement connectée à une grande table capable d'accueillir 14 personnes. Back kitchen, réserve sèche, chambre froide et lingerie en arrière.</p>
+        <p>Cuisine indépendante ouverte sur une grande table de 14 couverts. Back kitchen, réserve sèche, chambre froide et lingerie à l'arrière.</p>
       </div>
       <div class="common-card">
         <div class="icon">💻</div>
-        <h3>Espace de coworking</h3>
-        <p>Dix postes dans un espace calme, lumineux et ouvert sur le jardin. Connexion fibre, mobilier ergonomique, cabines pour les appels. Pensé pour les digital nomads en retraite active.</p>
+        <h3>Coworking</h3>
+        <p>40 m², 10 postes, ouvert sur le jardin et la piscine par des baies coulissantes. Connexion fibre. Les télétravailleurs sont au cœur de la vie de la maison.</p>
       </div>
       <div class="common-card">
         <div class="icon">🧘</div>
         <h3>Salle de yoga</h3>
-        <p>Un espace de 40 m² pour 10 pratiquants, largement ouvrable sur la terrasse ou le jardin grâce à des menuiseries coulissantes. Sol en bois clair, lumière naturelle zénithale.</p>
+        <p>40 m² pour 10 pratiquants, ouvrable sur le jardin par des menuiseries coulissantes. Sol en bois clair, lumière zénithale.</p>
       </div>
       <div class="common-card">
         <div class="icon">💆</div>
         <h3>Espace bien-être</h3>
-        <p>Hammam en pierre naturelle, sauna finlandais, douche sensorielle et zone de relaxation. Un parcours thermal intimiste pour compléter les journées sportives.</p>
+        <p>Hammam en pierre naturelle, sauna finlandais, douche sensorielle, zone de relaxation. Parcours thermal intimiste.</p>
       </div>
       <div class="common-card">
         <div class="icon">🏊</div>
         <h3>Piscine & Terrasses</h3>
-        <p>Un bassin de nage entouré de terrasses ombragées, de pergolas en bois et de transats. Cœur paysager du projet, visible depuis les espaces communs et certaines suites.</p>
+        <p>Bassin de nage entouré de pergolas et de transats. Visible depuis l'entrée, le salon et le coworking. Cœur paysager du projet.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="architecture" id="architecture">
+<!-- POTAGER VIVANT -->
+<section class="section section-soft" id="potager">
+  <div class="shell">
+    <div class="section-head">
+      <h2>Le potager vivant</h2>
+      <p>Plus qu'un jardin : une <strong>expérience</strong>. Les résidents récoltent eux-mêmes pour les repas communautaires.</p>
+    </div>
+    <div class="potager-grid">
+      <div class="potager-card"><div class="icon">🌿</div><h4>Herbes aromatiques</h4><span>Menthe, basilic, coriandre, romarin</span></div>
+      <div class="potager-card"><div class="icon">🍋</div><h4>Citronniers</h4><span>Citrons de Tunisie, limettes</span></div>
+      <div class="potager-card"><div class="icon">🍃</div><h4>Menthe fraîche</h4><span>Pour le thé du soir</span></div>
+      <div class="potager-card"><div class="icon">🌱</div><h4>Basilic</h4><span>Parfum méditerranéen</span></div>
+      <div class="potager-card"><div class="icon">🍅</div><h4>Tomates</h4><span>Variétés anciennes tunisiennes</span></div>
+      <div class="potager-card"><div class="icon">🫒</div><h4>Oliviers</h4><span>Huile d'olive maison</span></div>
+      <div class="potager-card"><div class="icon">🌶️</div><h4>Piments doux</h4><span>Pour la cuisine communautaire</span></div>
+      <div class="potager-card"><div class="icon">🧑‍🌾</div><h4>Récolte libre</h4><span>Cueillez, cuisinez, partagez</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ARCHITECTURE -->
+<section class="section" id="architecture">
   <div class="shell">
     <div class="section-head">
       <h2>Deux directions<br>architecturales</h2>
@@ -369,7 +544,8 @@ footer .legal{font-size:12px;color:var(--muted)}
   </div>
 </section>
 
-<section class="experience">
+<!-- EXPÉRIENCE -->
+<section class="section section-soft">
   <div class="shell">
     <div class="section-head">
       <h2>L'expérience Dar Selma</h2>
@@ -388,7 +564,8 @@ footer .legal{font-size:12px;color:var(--muted)}
   </div>
 </section>
 
-<section class="contact" id="contact">
+<!-- CONTACT -->
+<section class="section contact" id="contact">
   <div class="shell">
     <h2>Vous êtes intéressé ?</h2>
     <p>Le projet Dar Selma est en phase de conception architecturale.</p>
@@ -411,6 +588,5 @@ footer .legal{font-size:12px;color:var(--muted)}
   </div>
 </footer>
 
-<div class="toast" id="toast"></div>
 </body>
 </html>
